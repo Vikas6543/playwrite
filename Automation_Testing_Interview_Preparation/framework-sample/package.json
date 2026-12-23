@@ -1,0 +1,31 @@
+{
+  "name": "playwright-enterprise-framework-sample",
+  "version": "1.0.0",
+  "description": "Enterprise-style Playwright + TypeScript automation framework (UI, API and hybrid tests)",
+  "private": true,
+  "scripts": {
+    "demo-app": "node demo-app/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:qa": "cross-env TEST_ENV=qa playwright test",
+    "test:staging": "cross-env TEST_ENV=staging playwright test",
+    "report": "playwright show-report reports/html",
+    "clean": "node -e \"for (const d of ['test-results','reports','.auth']) require('fs').rmSync(d,{recursive:true,force:true})\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2",
+    "zod": "^4.6.7"
+  }
+}

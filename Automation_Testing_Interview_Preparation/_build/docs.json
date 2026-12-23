@@ -1,0 +1,14 @@
+[
+  { "id": "01_Playwright_Complete_Guide", "title": "Playwright Complete Guide", "subtitle": "Fundamentals to Advanced: locators, waits, assertions, fixtures, network, auth, debugging and more" },
+  { "id": "02_Playwright_Advanced_Framework", "title": "Playwright Advanced Framework", "subtitle": "Building an enterprise-grade TypeScript automation framework from scratch" },
+  { "id": "03_JavaScript_Interview_Guide", "title": "JavaScript Interview Guide", "subtitle": "JavaScript for automation engineers: core concepts, async, event loop and coding challenges" },
+  { "id": "04_TypeScript_Interview_Guide", "title": "TypeScript Interview Guide", "subtitle": "TypeScript for Playwright: types, generics, classes, utility types and typed frameworks" },
+  { "id": "05_Manual_Testing_Fundamentals", "title": "Manual Testing Fundamentals", "subtitle": "SDLC, STLC, test design, defect management, Agile and Scrum" },
+  { "id": "06_API_Testing_Complete_Guide", "title": "API Testing Complete Guide", "subtitle": "REST, HTTP, authentication, schema validation and API automation with Playwright" },
+  { "id": "07_SQL_Database_Interview_Guide", "title": "SQL & Database Interview Guide", "subtitle": "SQL from basics to advanced queries, database testing and validation in automation" },
+  { "id": "08_CICD_Git_DevOps_Guide", "title": "CI/CD, Git & DevOps Guide", "subtitle": "Git, GitHub Actions, Azure DevOps, Jenkins, Docker and running Playwright in pipelines" },
+  { "id": "09_Advanced_Automation_Concepts", "title": "Advanced Automation Concepts", "subtitle": "Framework design, OOP, SOLID, design patterns, flakiness and test strategy" },
+  { "id": "10_Real_Time_Scenario_Questions", "title": "Real-Time Scenario Questions", "subtitle": "100+ real-world scenario-based interview questions with approaches and code" },
+  { "id": "11_Coding_Interview_Questions", "title": "Coding Interview Questions", "subtitle": "JavaScript, TypeScript, Playwright, API, SQL and logical programming problems" },
+  { "id": "12_Complete_Mock_Interview", "title": "Complete Mock Interview", "subtitle": "Full mock interview rounds with model answers, evaluation rubrics and final revision" }
+]
