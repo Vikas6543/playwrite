@@ -1,0 +1,5 @@
+[
+  { "firstName": "", "lastName": "Sharma", "postalCode": "560001", "error": "Error: First Name is required" },
+  { "firstName": "Priya", "lastName": "", "postalCode": "560001", "error": "Error: Last Name is required" },
+  { "firstName": "Priya", "lastName": "Sharma", "postalCode": "", "error": "Error: Postal Code is required" }
+]

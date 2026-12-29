@@ -12,7 +12,7 @@ n=0
 tick() { n=$((n+1)); export GIT_AUTHOR_DATE="2026-01-10T10:$(printf %02d $n):00+05:30" GIT_COMMITTER_DATE="2026-01-10T10:$(printf %02d $n):00+05:30"; }
 run() { echo; echo "\$ $*"; "$@" 2>&1; }
 
-git init -q --bare origin.git
+git init -q --bare -b main origin.git
 run git init -b main shop-tests
 cd shop-tests
 git config core.autocrlf false
@@ -109,14 +109,23 @@ run git log --oneline -2
 
 echo; echo "===== RESET ====="
 git switch -q main
-for f in r1 r2; do echo $f > $f.txt; git add .; tick; git commit -qm "commit $f"; done
+echo "test('orders')" > tests/orders.spec.ts; git add .; tick; git commit -qm "test: add orders tests"
+echo "timeout: 90000" > config.txt; git add .; tick; git commit -qm "test: raise timeout to 90s"
 run git log --oneline -3
 run git reset --soft HEAD~1
 run git status --short
-run git reset --mixed HEAD
+tick; git commit -qm "test: raise timeout to 90s"
+run git reset --mixed HEAD~1
 run git status --short
+git add .; tick; git commit -qm "test: raise timeout to 90s"
+run git reset --hard HEAD~1
+run git status --short
+run cat config.txt
+echo "scratch" > notes.tmp
 run git reset --hard HEAD
 run git status --short
+run git clean -n
+run git clean -f
 run git log --oneline -2
 
 echo; echo "===== REVERT ====="
@@ -146,7 +155,7 @@ run git clone -q origin.git bob
 cd bob
 echo "bob" > bob.txt; git add .; tick; git commit -qm "test: bob adds api test"; git push -q origin main
 cd ../shop-tests
-git push -q origin main 2>&1 | tail -2
+run git push origin main
 run git fetch origin
 run git status -sb
 run git log --oneline main..origin/main

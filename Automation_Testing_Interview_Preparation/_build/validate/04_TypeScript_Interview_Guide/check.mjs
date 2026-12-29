@@ -7,7 +7,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-const here = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+import { fileURLToPath } from 'node:url';
+const here = path.dirname(fileURLToPath(import.meta.url));
 const src = path.resolve(here, '../../../_source/04_TypeScript_Interview_Guide');
 const out = path.join(here, 'extracted');
 fs.rmSync(out, { recursive: true, force: true });
