@@ -1,0 +1,1 @@
+{ "compilerOptions": { "noEmit": true, "types":["node"], "module":"nodenext", "verbatimModuleSyntax": true, "skipLibCheck": true }, "include": ["c.ts"] }
