@@ -8,7 +8,7 @@ Status legend: [ ] pending · [~] in progress · [x] completed & built
 | 02  | 02_Playwright_Advanced_Framework.pdf | [~]    |
 | 03  | 03_JavaScript_Interview_Guide.pdf    | [~]    |
 | 04  | 04_TypeScript_Interview_Guide.pdf    | [~]    |
-| 05  | 05_Manual_Testing_Fundamentals.pdf   | [~]    |
+| 05  | 05_Manual_Testing_Fundamentals.pdf   | [x] 87 pages |
 | 06  | 06_API_Testing_Complete_Guide.pdf    | [~]    |
 | 07  | 07_SQL_Database_Interview_Guide.pdf  | [~]    |
 | 08  | 08_CICD_Git_DevOps_Guide.pdf         | [~]    |

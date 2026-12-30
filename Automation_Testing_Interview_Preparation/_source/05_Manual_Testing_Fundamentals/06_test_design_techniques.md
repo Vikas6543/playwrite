@@ -101,8 +101,8 @@ stateDiagram-v2
   Active --> Attempt1: wrong password
   Attempt1 --> Attempt2: wrong password
   Attempt2 --> Locked: wrong password
-  Attempt1 --> Active: correct password
-  Attempt2 --> Active: correct password
+  Attempt1 --> LoggedIn: correct password (counter reset)
+  Attempt2 --> LoggedIn: correct password (counter reset)
   Locked --> Active: admin unlock or 30 min timeout
   Active --> LoggedIn: correct password
 ```
