@@ -4,9 +4,9 @@ Status legend: [ ] pending · [~] in progress · [x] completed & built
 
 | #   | PDF                                  | Status |
 | --- | ------------------------------------ | ------ |
-| 01  | 01_Playwright_Complete_Guide.pdf     | [~]    |
+| 01  | 01_Playwright_Complete_Guide.pdf     | [x] 107 pages |
 | 02  | 02_Playwright_Advanced_Framework.pdf | [~]    |
-| 03  | 03_JavaScript_Interview_Guide.pdf    | [~]    |
+| 03  | 03_JavaScript_Interview_Guide.pdf    | [x] 124 pages |
 | 04  | 04_TypeScript_Interview_Guide.pdf    | [~]    |
 | 05  | 05_Manual_Testing_Fundamentals.pdf   | [x] 87 pages |
 | 06  | 06_API_Testing_Complete_Guide.pdf    | [~]    |
