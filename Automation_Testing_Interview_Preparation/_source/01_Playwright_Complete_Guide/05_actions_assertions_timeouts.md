@@ -25,7 +25,7 @@ Before an action, Playwright re-finds the element and waits until it passes the 
 | `press`, `pressSequentially`, `focus`, `dispatchEvent`, `setInputFiles` | ✓ | | | | | |
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["click() called"] --> B["Resolve locator"]
   B --> C{"Exactly one element?"}
   C -- "0" --> B

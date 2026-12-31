@@ -27,7 +27,7 @@ TypeScript types **disappear at runtime**. After compilation (or Playwright's on
 3. Types do not replace assertions. `const total: number = await getTotal()` does not prove the total is correct.
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["checkout.spec.ts (TypeScript)"] --> B["Type checker (tsc --noEmit)"]
   B -->|"errors shown in editor / CI"| C["Developer fixes code"]
   A --> D["Playwright transform (strips types)"]

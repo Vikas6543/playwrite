@@ -29,7 +29,7 @@ Testing includes two kinds of activity:
 6. **Cost of late defects.** The later a defect is found, the more it costs to fix.
 
 ```mermaid
-flowchart LR
+flowchart TB
   R["Requirements: cost x1"] --> D["Design: x5"] --> C["Coding: x10"] --> T["System test: x20"] --> P["Production: x100"]
 ```
 

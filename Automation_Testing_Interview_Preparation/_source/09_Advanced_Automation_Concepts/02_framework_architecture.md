@@ -139,7 +139,7 @@ modular, page-object-based framework with data-driven tests, sometimes with a BD
 each type.
 
 ```mermaid
-flowchart LR
+flowchart TB
   L["Linear (record and play)"] --> M["Modular"]
   M --> LA["Library architecture"]
   LA --> DD["Data-driven"]

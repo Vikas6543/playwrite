@@ -125,7 +125,7 @@ Understanding the architecture explains almost every "why" question: why Playwri
 ### The big picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   T["Your test code (TypeScript)"] --> C["Playwright client library"]
   C -- "JSON messages over a pipe / WebSocket" --> S["Playwright server (driver, Node.js)"]
   S -- "CDP" --> CH["Chromium"]

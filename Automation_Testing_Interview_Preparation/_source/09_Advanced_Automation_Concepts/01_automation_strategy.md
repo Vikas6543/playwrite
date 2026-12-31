@@ -96,7 +96,7 @@ Use these criteria. A good candidate scores high on most of them.
 Timing matters as much as selection.
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Feature in development"] --> B["Unit and API tests by devs and SDETs"]
   B --> C["Feature stable in sprint"]
   C --> D["UI happy path and key negative paths automated"]

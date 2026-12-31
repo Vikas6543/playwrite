@@ -3,7 +3,7 @@
 Every build that reaches QA is a *change*. Most interview questions about smoke, sanity, regression and retesting are really asking: **"After a change, what do you test, in what order, and why?"** This chapter answers that, then covers exploratory testing, ad-hoc testing, end-to-end testing and static testing.
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["New build deployed to QA"] --> B{"Smoke test passes?"}
   B -- No --> R["Reject build, notify devs"]
   B -- Yes --> C["Retest fixed defects"]

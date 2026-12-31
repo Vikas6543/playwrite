@@ -110,10 +110,11 @@ def page_html(doc, index, body, toc, pages):
             f'<li class="t{e["level"]}"><a href="#{e["id"]}"><span class="lbl">{e["no"]}&nbsp; '
             f'{html.escape(e["text"])}</span><span class="dots"></span><span class="pg">{pg}</span></a></li>')
     title = html.escape(doc["title"])
+    css_title = doc["title"].replace("\\", "\\\\").replace('"', '\\"').replace("<", "\\3c ")  # CSS string, not HTML
     page_css = f"""
 @page {{ size: A4; margin: 18mm 15mm 18mm 15mm;
   @top-left {{ content: "Automation Testing Interview Preparation"; font: 7.5pt 'Segoe UI', Arial; color: #7b8794; }}
-  @top-right {{ content: "{title}"; font: 7.5pt 'Segoe UI', Arial; color: #7b8794; }}
+  @top-right {{ content: "{css_title}"; font: 7.5pt 'Segoe UI', Arial; color: #7b8794; }}
   @bottom-center {{ content: "Page " counter(page) " of " counter(pages); font: 8pt 'Segoe UI', Arial; color: #52606d; }} }}
 @page :first {{ @top-left {{ content: none; }} @top-right {{ content: none; }} @bottom-center {{ content: none; }} }}
 pre.hl {{ background: #272822; }}

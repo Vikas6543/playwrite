@@ -47,7 +47,7 @@ A **database** is an organised collection of data that is stored so it can be ea
 When you click **Save** on an HR portal's "Add Employee" form, the browser calls an API. The API runs SQL such as `INSERT INTO employees ...`, and the data is stored for good. **The UI is just a window onto the database.** The UI may say "Employee saved", yet the database may hold the wrong salary, a missing department or a duplicate row. That is why testers check the database.
 
 ```mermaid
-flowchart LR
+flowchart TB
   U["User on HR portal"] --> UI["Web UI"]
   UI -->|HTTP request| API["Backend API"]
   API -->|SQL| DB[("Database")]

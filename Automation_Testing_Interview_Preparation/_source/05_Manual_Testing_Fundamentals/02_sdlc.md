@@ -15,7 +15,7 @@ The **Software Development Life Cycle (SDLC)** is the structured sequence of act
 | 7. Maintenance | Bug fixes, enhancements, patches | Patches, new versions | Regression for patches, analysing production issues |
 
 ```mermaid
-flowchart LR
+flowchart TB
   A[Requirements] --> B[Planning] --> C[Design] --> D[Development] --> E[Testing] --> F[Deployment] --> G[Maintenance]
   G -->|"feedback and change requests"| A
 ```
@@ -142,7 +142,7 @@ flowchart LR
 **Agile** is an iterative, incremental approach built on the Agile Manifesto values: individuals and interactions, working software, customer collaboration and responding to change. Work is delivered in short iterations (sprints of 1–4 weeks), each producing potentially shippable software. Testing happens **continuously inside each sprint**, not as a separate phase. Scrum and Kanban are the most common frameworks (covered in detail in the Agile chapter).
 
 ```mermaid
-flowchart LR
+flowchart TB
   PB[Product backlog] --> SP[Sprint planning]
   SP --> S["Sprint: design, code, test together"]
   S --> INC[Potentially shippable increment]
@@ -162,7 +162,7 @@ flowchart LR
 **DevOps** extends Agile by bringing development and operations together with automation of build, test, deploy and monitoring — **continuous integration, continuous delivery/deployment, continuous testing and continuous monitoring**. The goal is to release small changes frequently and safely.
 
 ```mermaid
-flowchart LR
+flowchart TB
   P[Plan] --> C[Code] --> B[Build] --> T[Test] --> R[Release] --> D[Deploy] --> O[Operate] --> M[Monitor]
   M -->|"feedback"| P
 ```

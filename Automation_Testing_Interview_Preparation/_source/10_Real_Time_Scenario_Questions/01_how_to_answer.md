@@ -2,7 +2,7 @@
 
 Scenario questions are the part of an Automation QA / SDET interview where most candidates with 2–4 years of experience either shine or fail. The interviewer is no longer asking *"What is a locator?"*. They are asking *"Your login test fails every third run in CI. What do you do?"*. There is no single correct sentence to memorise. The interviewer wants to watch **how you think**.
 
-This guide contains **136 real-world scenarios**, grouped by theme. Every scenario follows the same structure so you can practise answering out loud:
+This guide contains **108 real-world scenarios**, grouped by theme. Every scenario follows the same structure so you can practise answering out loud:
 
 | Block | What it gives you |
 |-------|-------------------|
@@ -44,7 +44,7 @@ You need two shapes of answer. Technical scenarios ("an element is visible but n
 | **P**revent | Say how you stop it happening again | "I added an `addLocatorHandler` for the cookie banner and a lint rule against `waitForTimeout`." |
 
 ```mermaid
-flowchart LR
+flowchart TB
   C["Clarify"] --> D["Diagnose root cause"]
   D --> A["Approach and why"]
   A --> I["Implement - code"]
@@ -145,15 +145,15 @@ test('self-contained demo with setContent', async ({ page }) => {
 
 | Chapter | Scenarios | Typical interview round |
 |---------|-----------|-------------------------|
-| Locators & Dynamic UI | S1–S13 | Technical round 1, live coding |
-| Waits, Timing & Flakiness | S14–S25 | Technical round 1 and 2 |
-| Authentication & Sessions | S26–S37 | Technical round 2, framework discussion |
-| Test Data & Environments | S38–S48 | Framework discussion |
-| Parallel Execution & Suite Performance | S49–S57 | SDET / lead round |
-| Browser Features | S58–S70 | Live coding |
-| Network, API & Mocking | S71–S82 | Technical round 2 |
-| Tables, Grids, Charts & Widgets | S83–S96 | Live coding |
-| CI/CD & Debugging | S97–S106 | SDET / DevOps-minded round |
-| Framework Design & Maintenance | S107–S117 | Architect / lead round |
-| Cross-browser, Mobile, Visual & Accessibility | S118–S124 | Technical round 2 |
-| Process, Collaboration & Behavioural | S125–S136 | Manager / HR-technical round |
+| Locators & Dynamic UI | S1–S9 | Technical round 1, live coding |
+| Waits, Timing & Flakiness | S10–S18 | Technical round 1 and 2 |
+| Authentication & Sessions | S19–S27 | Technical round 2, framework discussion |
+| Test Data & Environments | S28–S36 | Framework discussion |
+| Parallel Execution & Suite Performance | S37–S45 | SDET / lead round |
+| Browser Features | S46–S54 | Live coding |
+| Network, API & Mocking | S55–S63 | Technical round 2 |
+| Tables, Grids, Charts & Widgets | S64–S72 | Live coding |
+| CI/CD & Debugging | S73–S81 | SDET / DevOps-minded round |
+| Framework Design & Maintenance | S82–S90 | Architect / lead round |
+| Cross-browser, Mobile, Visual & Accessibility | S91–S99 | Technical round 2 |
+| Process, Collaboration & Behavioural | S100–S108 | Manager / HR-technical round |

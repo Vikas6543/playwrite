@@ -320,7 +320,7 @@ This is one of the five most-asked SQL interview questions. All three remove som
 | Needed permission | DELETE | ALTER (MySQL: DROP; SQL Server: ALTER) | DROP / ownership |
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Need to remove data?"] --> B{"Some rows only?"}
   B -->|Yes| DEL["DELETE ... WHERE"]
   B -->|No, all rows| C{"Keep the table?"}

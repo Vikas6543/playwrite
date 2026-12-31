@@ -4,15 +4,15 @@ Status legend: [ ] pending · [~] in progress · [x] completed & built
 
 | #   | PDF                                  | Status |
 | --- | ------------------------------------ | ------ |
-| 01  | 01_Playwright_Complete_Guide.pdf     | [x] 107 pages |
+| 01  | 01_Playwright_Complete_Guide.pdf     | [x] 110 pages |
 | 02  | 02_Playwright_Advanced_Framework.pdf | [~]    |
-| 03  | 03_JavaScript_Interview_Guide.pdf    | [x] 124 pages |
-| 04  | 04_TypeScript_Interview_Guide.pdf    | [~]    |
-| 05  | 05_Manual_Testing_Fundamentals.pdf   | [x] 87 pages |
+| 03  | 03_JavaScript_Interview_Guide.pdf    | [x] 125 pages |
+| 04  | 04_TypeScript_Interview_Guide.pdf    | [x] 53 pages |
+| 05  | 05_Manual_Testing_Fundamentals.pdf   | [x] 92 pages |
 | 06  | 06_API_Testing_Complete_Guide.pdf    | [~]    |
-| 07  | 07_SQL_Database_Interview_Guide.pdf  | [~]    |
+| 07  | 07_SQL_Database_Interview_Guide.pdf  | [x] 102 pages |
 | 08  | 08_CICD_Git_DevOps_Guide.pdf         | [~]    |
-| 09  | 09_Advanced_Automation_Concepts.pdf  | [~]    |
+| 09  | 09_Advanced_Automation_Concepts.pdf  | [x] 62 pages |
 | 10  | 10_Real_Time_Scenario_Questions.pdf  | [~]    |
 | 11  | 11_Coding_Interview_Questions.pdf    | [~]    |
 | 12  | 12_Complete_Mock_Interview.pdf       | [~]    |

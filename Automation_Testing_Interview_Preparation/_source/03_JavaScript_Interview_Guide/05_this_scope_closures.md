@@ -246,7 +246,7 @@ console.log(another());
 > ```
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["makeCounter() runs"] --> B["creates count = 0"]
   B --> C["returns increment"]
   C --> D["makeCounter finishes"]

@@ -39,7 +39,7 @@ Three properties make locators powerful:
 | **Strict** | An action on a locator that matches 2+ elements throws | You never click the wrong "Delete" button silently |
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Locator created (just a query)"] --> B["Action or assertion called"]
   B --> C["Resolve query in the current DOM"]
   C --> D{"Exactly one match?"}

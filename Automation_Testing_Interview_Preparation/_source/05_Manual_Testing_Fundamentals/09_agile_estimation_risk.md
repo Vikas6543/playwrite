@@ -16,7 +16,7 @@ Most automation roles sit inside Scrum teams. Interviewers want to know how you 
 ## Scrum framework
 
 ```mermaid
-flowchart LR
+flowchart TB
   PB["Product backlog"] --> SP["Sprint planning"]
   SP --> SB["Sprint backlog"]
   SB --> S["Sprint: 1–4 weeks, daily standup"]

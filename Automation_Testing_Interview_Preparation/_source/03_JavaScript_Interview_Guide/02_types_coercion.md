@@ -21,7 +21,7 @@ JavaScript has **seven primitive types** and **one reference type** (object). Fu
 ## Primitives vs References
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph Stack["Variables"]
     a["a = 10"]
     b["b = 10 (a copy)"]

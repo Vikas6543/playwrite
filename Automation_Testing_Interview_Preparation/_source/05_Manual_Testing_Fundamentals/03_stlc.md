@@ -5,7 +5,7 @@ The **Software Testing Life Cycle (STLC)** is the sequence of testing activities
 ## STLC phases overview
 
 ```mermaid
-flowchart LR
+flowchart TB
   RA["1. Requirement analysis"] --> TP["2. Test planning"]
   TP --> TD["3. Test case design"]
   TD --> ES["4. Environment setup"]

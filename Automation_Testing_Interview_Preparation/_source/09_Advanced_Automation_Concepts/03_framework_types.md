@@ -25,7 +25,7 @@ combination duplicates code; a data table is easier to review and extend. Busine
 | Builders / faker | Unique data per run | Not a fixed oracle; log the generated values |
 
 ```mermaid
-flowchart LR
+flowchart TB
   F["login-cases.json or login-cases.csv"] --> L["Loader: parse and validate"]
   L --> G["for each row: generate a test"]
   G --> T1["test: valid user"]
@@ -166,7 +166,7 @@ UFT keyword view, Katalon). **Cost:** you build and maintain an interpreter, deb
 (types, autocomplete, refactoring) is lost.
 
 ```mermaid
-flowchart LR
+flowchart TB
   K["Keyword table: rows of keyword, target, value"] --> E["Keyword engine"]
   E --> M["Action map: keyword to function"]
   M --> P["Playwright page and locators"]

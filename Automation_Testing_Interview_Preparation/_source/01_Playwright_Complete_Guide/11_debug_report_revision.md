@@ -26,7 +26,7 @@ A trace is a zip file containing, for every action:
 - metadata (browser, viewport, timing).
 
 ```mermaid
-flowchart LR
+flowchart TB
   F["CI test fails"] --> R["Open HTML report"]
   R --> T["Open trace for the failed attempt"]
   T --> A["Find the failing step in the action list"]

@@ -122,7 +122,7 @@ class ProductsPage {
 Every object has an internal link (`[[Prototype]]`) to another object. When a property isn't found on the object, JavaScript looks it up along this chain until it reaches `null`.
 
 ```mermaid
-flowchart LR
+flowchart TB
   lp["lp (instance): name, url"] --> LP["LoginPage.prototype: open, login"]
   LP --> BP["BasePage.prototype: open, visits"]
   BP --> OP["Object.prototype: toString, hasOwnProperty"]

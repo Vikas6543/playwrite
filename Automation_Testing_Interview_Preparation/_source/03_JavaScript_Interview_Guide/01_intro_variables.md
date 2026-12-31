@@ -125,7 +125,7 @@ try {
 > ```
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Enter block"] --> B["let x registered, uninitialised"]
   B --> C["TDZ: any access throws ReferenceError"]
   C --> D["let x = 5 executes"]

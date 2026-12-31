@@ -84,7 +84,7 @@ flowchart TD
 | **Incremental** (general term) | Add and test one module at a time | Stubs or drivers | Easy defect localisation | Takes longer to plan |
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph TopDown["Top-down"]
     T1["UI"] --> T2["Transfer"] --> T3["Stub: limit check"]
   end
